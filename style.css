@@ -1,16 +1,9 @@
-<head>
-    <style>
-    p{
-        color:double-button;
-    }
-    </style>
-</head>
-
-body{
+body {
     background-color: lightgray;
 }
 
 h1 {
-    color:darkblue;
+    color: darkblue;
 }
-<link rel="stylesheet" href="style.css">
+
+<link rel ="stylesheet" href="style.css"
